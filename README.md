@@ -67,14 +67,20 @@ Verified the AMI under EC2 → AMIs → Owned by me.
 
 ## Screenshots
 
-Implementation screenshots are available in the `screenshots/` directory.
+### 1. EC2 Instance Running
+![EC2 Instance Running](screenshots/01-EC2-Running.png)
 
-1. EC2 instance running
-2. Security Group inbound rules
-3. SSH connection
-4. Nginx website live in browser
-5. AMI creation confirmation
+### 2. Security Group Inbound Rules
+![Security Group Inbound Rules](screenshots/02-Security-Group-Inbound-Rules.png)
 
+### 3. SSH Connection
+![SSH Connection](screenshots/03-SSH-Connection.png)
+
+### 4. Nginx Website Live
+![Nginx Website Live](screenshots/04-Nginx-Website-Live.png)
+
+### 5. AMI Creation
+![AMI Creation - Available](screenshots/05-AMI-Creation-Available.png)
 ## Outcome
 
 Successfully configured an Ubuntu EC2 instance, installed and started the Nginx web server, verified website accessibility through the public IP address, and created an AMI backup.
